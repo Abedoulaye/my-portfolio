@@ -73,8 +73,7 @@ export default function Projects() {
           <img src={laptopTracker} alt="laptop trackerproject" />
           <h4>Laptop Tracker</h4>
           <p>
-            A full-stack price tracker that pulls eBay listings for three laptop brands every six hours via a background
-job,
+            A full-stack price tracker that pulls eBay listings for three laptop brands every six hours via a background job,
           </p>
 
           <div className="tags">
