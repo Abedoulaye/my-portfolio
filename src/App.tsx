@@ -3,7 +3,7 @@ import { Hero } from "../components/Hero.tsx";
 import Skills from "../components/skills.tsx";
 import About from "../components/about.tsx";
 import Projects from "../components/projects.tsx";
-import resume from "../public/Abedoulaye_Dia_Resume.pdf.docx20260922-26-3z149v20260922-26-he6zcl.pdf";
+import resume from "../public/Abedoulaye_Dia_Resume (1).pdf";
 
 function App() {
   return (

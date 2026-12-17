@@ -1,6 +1,6 @@
 import diariatas_fabrics from "../assets/diariatas_fabrics.png";
-import nexus from "../assets/nexus-screenshot.png";
-import coinsight from "../assets/coinsight-screenshot.png";
+import laptopTracker from "../assets/laptop-screenshot.png";
+import recall from "../assets/recall.png";
 
 export default function Projects() {
   return (
@@ -70,19 +70,20 @@ export default function Projects() {
         </div>
 
         <div className="project-card">
-          <img src={nexus} alt="Nexus AI project" />
-          <h4>AI Agent</h4>
+          <img src={laptopTracker} alt="laptop trackerproject" />
+          <h4>Laptop Tracker</h4>
           <p>
-            an AI coding and debugging Agent that can write and execute code to
-            fix issues using OpenAI's function-calling API
+            A full-stack price tracker that pulls eBay listings for three laptop brands every six hours via a background
+job,
           </p>
 
           <div className="tags">
-            <div className="tag python">Python</div>
-            <div className="tag open-ai">OpenAI</div>
+            <div className="tag react">React</div>
+            <div className="tag typescript">Go</div>
+            <div className="tag postgres">PostgreSQL</div>
 
             <a
-              href="https://github.com/Abedoulaye/Agent"
+              href="https://github.com/Abedoulaye/laptop-tracker"
               target="_blank"
               rel="noopener noreferrer"
               className="open-in-a-new-tab-icon"
@@ -101,20 +102,19 @@ export default function Projects() {
         </div>
 
         <div className="project-card">
-          <img src={coinsight} alt="Coinsight project" />
-          <h4>Coinsight</h4>
+          <img src={recall} alt="project called recall" />
+          <h4>Recall</h4>
           <p>
-            AI-integrated Real-time cryptocurrency dashboard, with price
-            tracking, interactive charts, and an investment calculator. Powered
-            by the CoinGecko API.
+            A full-stack spaced-repetition platform that schedules flashcard reviews using my own SM-2 inspired
+algorithm. It is designed for any subject: languages, courses, definitions and more.
           </p>
           <div className="tags">
             <div className="tag react">React</div>
-            <div className="tag typescript">TypeScript</div>
-            <div className="tag css">CSS</div>
+            <div className="tag python">Python</div>
+            <div className="tag open-ai">Django</div>
 
             <a
-              href="https://github.com/abedoulaye/coin-sight"
+              href="https://github.com/abedoulaye/recall"
               target="_blank"
               rel="noopener noreferrer"
               className="open-in-a-new-tab-icon"
